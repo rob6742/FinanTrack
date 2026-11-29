@@ -16,7 +16,7 @@ build and run
 cargo build && cargo run
 ```
 
-### launch using optimizations
+### launch using optimizations(recommended)
 ```
 cargo build --release && cargo run --release
 ```
