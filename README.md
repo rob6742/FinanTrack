@@ -6,7 +6,7 @@ An offline personal finance manager built with Rust and Iced framework (WARNING:
 git clone https://github.com/rob6742/FinanTrack/
 ```
 
-### launch:
+### launch
 verify the code(you can ignore the warnings)
 ```
 cargo check
