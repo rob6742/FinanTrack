@@ -1,0 +1,12 @@
+[package]
+name = "FinanTrack"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Rob <somesdudei@tutamail.com>"]
+description = "An offline personal finance manager built with Rust and Iced framework"
+
+[dependencies]
+iced = "0.14.0"
+serde = { version = "1", features = ["derive"]}
+serde_json = "1"
